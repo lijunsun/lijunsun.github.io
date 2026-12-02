@@ -8,7 +8,6 @@ redirect_from:
 
 {% include base_path %}
 
-* [CV in PDF](http://smart.lab.mcgill.ca/sunlijun_cv.pdf)
 
 Education
 ======
@@ -30,7 +29,7 @@ Work Experience
 Professional Service & Affiliation
 =====
 * Managing Editor, [Artificial Intelligence for Transportation](https://www.sciencedirect.com/journal/artificial-intelligence-for-transportation)
-* Associate Editor, [Transportation Research Part C](https://www.sciencedirect.com/journal/transportation-research-part-c-emerging-technologies)
+* Area Editor, [Transportation Research Part C](https://www.sciencedirect.com/journal/transportation-research-part-c-emerging-technologies)
 * Associate Editor, [Transportation Science](https://pubsonline.informs.org/journal/trsc)
 * Associate Editor, [Data Science in Science](https://www.tandfonline.com/journals/udss20)
 * Associate Editor, [Automotive Innovation](https://link.springer.com/journal/42154)
