@@ -4,7 +4,7 @@ permalink: /news/
 author_profile: true
 ---
 
-* 10/2025：Zhihao has successfully defended their phd. Congratulations, Dr. Zheng!
+* 10/2025: Zhihao has successfully defended their phd. Congratulations, Dr. Zheng!
 
 * 2/2025: We released the python code for ["Generalized Least Squares Tensor Factorization"](https://arxiv.org/abs/2412.07041). The implementation is very fast using the conjugate gradient method and Kronecker matrix vector multiplication, together with slicing and zero-padding operations. Please see a demo on Github at [this link](https://github.com/MengyingLei/GLSKF).
 
@@ -248,7 +248,7 @@ Professionals (CICTP).
 
 * 12/2018: Kangli Zhu joined our group as a visiting PhD student from Beijing Jiao Tong University.
 
-* 12/2018: Dr. Sun gave presentations on Bayesian temporal facotorization models at Shanghai Jiao Tong Univeristy, Tsinghua University, Beihang University, Beijing Jiao Tong University, and Beijing Institute of Technology.  
+* 12/2018: Dr. Sun gave presentations on Bayesian temporal factorization models at Shanghai Jiao Tong Univeristy, Tsinghua University, Beihang University, Beijing Jiao Tong University, and Beijing Institute of Technology.  
 
 * 11/2018: Dr. Sun becomes a member of [CIRRELT](https://www.cirrelt.ca/) officially.
 

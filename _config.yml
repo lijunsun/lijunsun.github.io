@@ -10,7 +10,6 @@ locale                   : "en-US"
 title                    : "Lijun Sun - Homepage"
 title_separator          : "-"
 name                     : &name "Lijun Sun"
-description              : &description "Associate Professor"
 description              : &description "Civil Engineering | McGill University"
 url                      : https://lijunsun.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,7 +25,6 @@ comments:
     shortname            :
   discourse:
     server               : # https://meta.discourse.org/t/embedding-discourse-comments-via-javascript/31963 , e.g.: meta.discourse.org
-  facebook:
     appid                :
     num_posts            : # 5 (default)
     colorscheme          : # "light" (default), "dark"
@@ -95,31 +93,11 @@ author:
   employer         :
   googlescholar    : "https://scholar.google.com/citations?user=qi4IEtkAAAAJ"
   email            : "lijun.sun[at]mcgill.ca"
-  uri              :
-  bitbucket        :
-  codepen          :
-  dribbble         :
-  flickr           :
-  facebook         :
-  foursquare       :
+  uri              : "http://smart.lab.mcgill.ca/"
   github           : "lijunsun"
-  google_plus      :
-  keybase          :
-  instagram        :
-  lastfm           :
   linkedin         : "lijun-sun-8101a716"
   orcid            : "https://orcid.org/0000-0001-9488-0712"
-  pinterest        : 
-  soundcloud       :
-  stackoverflow    : # http://stackoverflow.com/users/123456/username
-  steam            :
-  tumblr           :
   twitter          : "lijunsun0"
-  vine             : 
-  weibo            :
-  xing             :
-  youtube          :
-  wikipedia        :
 
 
 # Reading Files
@@ -259,7 +237,7 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: America/Toronto # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins
@@ -288,12 +266,6 @@ whitelist:
 #  - <base_path>/tags/my-awesome-tag/index.html ~> path: /tags/
 #  - <base_path/categories/my-awesome-category/index.html ~> path: /categories/
 #  - <base_path/my-awesome-category/index.html ~> path: /
-category_archive:
-  type: liquid
-  path: /categories/
-tag_archive:
-  type: liquid
-  path: /tags/
 # https://github.com/jekyll/jekyll-archives
 # jekyll-archives:
 #   enabled:

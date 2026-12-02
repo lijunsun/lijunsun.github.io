@@ -14,7 +14,7 @@ author_profile: true
   {% include archive-single.html %}
 {% endfor %} -->
 
-Other courese
+Other courses
 =====
 * CMU, [Data over Space and Time (36-467/667)](http://www.stat.cmu.edu/~cshalizi/dst/18/)
 * Stanford, [Stats 253: Analysis of Spatial and Temporal Data](https://web.stanford.edu/class/stats253/lectures_2014.html)

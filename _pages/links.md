@@ -98,7 +98,7 @@ Writing & Latex
 * [How to write a great research paper (video)](https://www.microsoft.com/en-us/research/academic-program/write-great-research-paper/)
 * [How to write a great research paper (slide)](https://www.cis.upenn.edu/~sweirich/icfp-plmw15/slides/peyton-jones.pdf)
 * [Mathematical Writing (Knuth)](http://tex.loria.fr/typographie/mathwriting.pdf)
-* [Writing ariticles for scientific journals](https://lijunsun.github.io/files/Writing_articles_for_scientific_journals.pdf)
+* [Writing articles for scientific journals](https://lijunsun.github.io/files/Writing_articles_for_scientific_journals.pdf)
 * [Improving your scientific writing: a short guide](https://lijunsun.github.io/files/ScientificWritingV39.pdf)
 * [overleaf](https://www.overleaf.com/)
 * [linggle](http://linggle.com/)
